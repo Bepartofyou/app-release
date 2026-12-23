@@ -1,23 +1,23 @@
 {
-  "version": "0.1.15",
-  "notes": "Candy Desktop 0.1.15: pending assignment, administrator cross-user profiles, per-device Overlay policy, and resilient Direct paths.",
-  "pub_date": "2026-11-23T23:53:53.752245Z",
+  "version": "0.1.16",
+  "notes": "Candy Desktop 0.1.16: more reliable NAT and multi-WAN detection, isolated connection state, and updated network metadata.",
+  "pub_date": "2026-12-23T17:12:17.655035Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbm8zcGpZNVRBQllVR1AzTFBCUmM2UVpxRzQ1MW40bnZQVGxjbVdNTFR4bDJidSs0aHkvNGVxSkgxQmlNTzNlRnlUTTlQTG5MYmYvRitiRlR4eGwrakFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDUzMTkzCWZpbGU6Q2FuZHkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNQpBZlUvK3ZaTTB4RTNWdTU2b000aWk2TTgyTE0xa1NJd0M4Y2ZQaGhyVDlwYW1GTEMyQXpiejJqWURqOUpHWkwvVmZmdHdrQTloZGRRejVmWmxGSTFBUT09Cg==",
-      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.15/Candy-0.1.15-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbmt5bWxNenNDdzBuN285Wm5IWVZRZTR4Y1gyeVFQQlZwQXB0SEpSOUVsRW5GaEl0TFhLOVhNZmFBdkcvWFdKRXRQWDFzc1FVMDdCQmszL0dKd3RyMkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ0NDQyCWZpbGU6Q2FuZHkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNgo0RkYxT29ETkFVM1dFbHZoNSsrRG0xUkVPNStOWWxDTm91VS9tYVMwem0xRVJURk43Mjh1ZS93Z09kdjdRcllIakpUZWFTdlpPRTdSS1BKa0RnOG9DUT09Cg==",
+      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.16/Candy-0.1.16-macos-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbnB5Uks0Z0ZaTlZZb2RFcjgrazJSczFwa0pkbnkrOG9hcFVLem9xcWxYR011cXRBS2loZ0NWZ0s0dGFrVmlMa3FOMWhKZ2EzSmpxWExwUUI2TndRNkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDUzNTQ2CWZpbGU6Q2FuZHkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNQozYjh5NFd5RzdPVUJYYlhmT3Z0R3V3S1Fzb2tNSTdhTk4yam5JQzAvZk5QSEhlZEJBKzA2MlY0Zk9GOTVQNm1HOE5QclV3YTQycWZrZVF6d1dyY3ZCdz09Cg==",
-      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.15/Candy-0.1.15-macos-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbnVqQjY2RUF1YVMrdDdrT2tlZ21rYmF4cERoVC9mbDMrUEVOQTVXWldrbE83TkhWZDdDRHNkejdvd3BBR1lKU05GWnBlUnZKenk5TW5WWE4xN3EwYkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1MTQxCWZpbGU6Q2FuZHkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNgpCUkxQVnZ4R2dxQmh0OHNzTXR2UkUyL0Frem13SHpqL3ExSzNYcTV5Rkxxd2src1NmeU9LRmZzREJ5Vm1qWk14WWVIQ3hnNE9qNFRHdXpJSjVSajdEUT09Cg==",
+      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.16/Candy-0.1.16-macos-x86_64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbm1UMGxLa3g3ZUY1R3VMVXp3OFA3dDNYc0Y5SHpvenJIZXZOZlhJT2JBeThIdm5wN1BXZVFsQ3dQMFhmOHpsUU0vMGQzVWZldEJTczkwNFVVSGl0TlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDU1ODg0CWZpbGU6Q2FuZHktMC4xLjE1LXdpbmRvd3MteDg2XzY0LmV4ZQl2ZXJzaW9uOjAuMS4xNQo2RHVaTkovSTlVaWlXRkJ2NGVsYWdUc1BWcDhWVmZRdURWVjhPQ0pGVmNJVExQK0VNWkthcmZqRVUwVWNuaUxUUjFnY1Bsd3F4UmoyL0tRVkozYk1CUT09Cg==",
-      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.15/Candy-0.1.15-windows-x86_64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbmtUOCtVbDMwbHRoRUpkUGZDQVFXTkY0VTRPcVN1aWpvNUlwL1hGcTY3S3VQYnhOaVNHa1AvZzZpUG82emFCbEErdjk1WmxwbXdtN1BBMUZ2TFNkZ0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1MTA0CWZpbGU6Q2FuZHktMC4xLjE2LXdpbmRvd3MteDg2XzY0LmV4ZQl2ZXJzaW9uOjAuMS4xNgpGTzhYY0dRYlh1bmtoUHBUMmRCL1dHRFNxZkdSZGlZTEJYTmc4ZE1oU1dZTXArSVM3VElEVUY4czk4ZU9HTXo2OEMwOW95b1JpcjNycTZJTEpPWVpDUT09Cg==",
+      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.16/Candy-0.1.16-windows-x86_64.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbnNCVVR4cFRKNGw3YUJjbVdpL1FKbklndS9KTG5WYkVJdjdCaWg4am4xOG9CSTlhZERON21CaFVrcWkwTkpscUxwOUc2QW9jZlMySGJ3UlB0TTh5T3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDU1NTgzCWZpbGU6Q2FuZHktMC4xLjE1LXdpbmRvd3MtYXJtNjQuZXhlCXZlcnNpb246MC4xLjE1Cnh6T1VBbjJhUjRVa3ByeUhnTCtLQy9SZmRwNE5mblNxWmlxTUVUakhpVC9taWNkZitEcUFPS1JJOXV3ei90RlRrWEJ2eDF5K2kvaVRLekxkYVR3a0NBPT0K",
-      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.15/Candy-0.1.15-windows-arm64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY20xdkZLVHJnbnVQR0IxOUlLZHRQbnE5VlI0K0ZXdVJLYWFvTEgxNVFoZHhOcjBIRzd5WGh5MEhCeTd2K3QxeW5NRWxxYXc3YUFrU0VMYVlPdVNZQVRZV3NLWW40MVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1MDQ5CWZpbGU6Q2FuZHktMC4xLjE2LXdpbmRvd3MtYXJtNjQuZXhlCXZlcnNpb246MC4xLjE2CnNwZ2hZNWt5UUJwRkM5K1g5UVN2YktWeE1YVnFXMGpxaVFPSFoxSThabmk1Vk1JOC82NWVpSTF6UC8wOEVZSHVoY2dCNlJ4WUNqNmg2RzNadnl5MkJnPT0K",
+      "url": "https://github.com/Bepartofyou/app-release/releases/download/candy-desktop-v0.1.16/Candy-0.1.16-windows-arm64.exe"
     }
   }
 }
